@@ -1,0 +1,47 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tampilan Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button onclick="logout()">logout</button>
+  <script>
+       function validateform(event) {
+         event.preventDafutlt();
+         
+         const username = document.getElementById('username').value;
+         const password = document.getElementById('password').value;
+         
+         
+         if (username === 'Den Dimas' && password === 'NewSupraOne') {
+             window.location.href = 'dashboard·html';
+         } else {
+            alert('username atau password salah. cobak baleni maneh.')
+         }
+         function logout() {
+           
+           
+      window.location.href ='html dimas.html';
+         }
+       }
+  </script>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form onsubmit="validateForm(event)">
+    <form action="dashboard.html" method="POST">
+      <div class="input-group">
+        <label for="username">Username</label>
+        <input type="text" id="Den Dimas" name="username" required>
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="text" id="NewSupraOne" name="password" required>
+      </div>
+      <button type="gas">Gas</button>
+    </form>
+    </form>
+  </div>
+</body>
+</html>
